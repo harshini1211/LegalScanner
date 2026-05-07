@@ -1,0 +1,17 @@
+{
+  "name": "legalscanner",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:api": "npm run dev -w apps/web-api",
+    "dev:extension": "npm run dev -w apps/extension",
+    "build:api": "npm run build -w apps/web-api",
+    "build:extension": "npm run build -w apps/extension",
+    "build": "npm run build -w apps/web-api && npm run build -w apps/extension"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
